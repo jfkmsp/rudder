@@ -449,7 +449,7 @@ limitations under the License.
     <asm-version>9.7</asm-version>
     <!-- Level of Java compatibility, here 1.8+ -->
     <bouncycastle-compat>jdk18on</bouncycastle-compat>
-    <bouncycastle-version>1.78.1</bouncycastle-version>
+    <bouncycastle-version>1.79</bouncycastle-version>
     <better-files-version>3.9.2</better-files-version>
     <sourcecode-version>0.4.2</sourcecode-version>
     <quicklens-version>1.9.7</quicklens-version>
